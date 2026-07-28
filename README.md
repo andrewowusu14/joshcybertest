@@ -16,8 +16,7 @@
 
 
 
-[linkedin]: https://linkedin.com/in/joshmadakor
-
+[linkedin]: www.linkedin.com/in/andrew-owusu-appiah-7821a12b5
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
